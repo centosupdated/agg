@@ -1,7 +1,7 @@
 Summary: Anti-Grain Geometry graphical rendering engine
 Name:    agg
 Version: 2.5
-Release: 16%{?dist}
+Release: 18%{?dist}
 Group:   System Environment/Libraries
 URL:     http://www.antigrain.com
 License: GPLv2+
@@ -85,6 +85,12 @@ mv __clean_examples __dist_examples/examples
 rm -rf $RPM_BUILD_ROOT
 
 %changelog
+* Tue Jan 28 2014 Daniel Mach <dmach@redhat.com> - 2.5-18
+- Mass rebuild 2014-01-24
+
+* Fri Dec 27 2013 Daniel Mach <dmach@redhat.com> - 2.5-17
+- Mass rebuild 2013-12-27
+
 * Fri Feb 22 2013 Jon Ciesla <limburgher@gmail.com> - 2.5-16
 - Fix FTBFS, BZ 913873.
 
